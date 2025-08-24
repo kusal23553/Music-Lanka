@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "181705531937",
+    "project_id": "music-lanka-5c071",
+    "storage_bucket": "music-lanka-5c071.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:181705531937:android:da917f02b78f2e11d73960",
+        "android_client_info": {
+          "package_name": "com.vidu.musiclanka"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAAenbS8ULywRpERLinuG4eAjKkKpEhujo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
